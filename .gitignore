@@ -20,13 +20,24 @@ profile.cov
 # Dependency directories (remove the comment below to include it)
 # vendor/
 
-# Go workspace file
-go.work
-go.work.sum
-
 # env file
 .env
 
 # Editor/IDE
-# .idea/
-# .vscode/
+.idea/
+.vscode/
+
+# Build outputs
+bin/
+dist/
+tmp/
+
+# Profiling and debugging artifacts
+*.prof
+*.pprof
+cpu.out
+mem.out
+
+# OS files
+.DS_Store
+Thumbs.db
